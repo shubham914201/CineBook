@@ -1,0 +1,125 @@
+/* MOVIE DETAILS PAGE */
+
+.movie-details {
+  max-width: 1150px;
+  margin: 55px auto;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  background: #1c1728;
+  border: 1px solid #302641;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* MOVIE POSTER */
+
+.movie-details img {
+  width: 320px;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.movie-details img:hover {
+  transform: scale(1.02);
+}
+
+/* MOVIE INFORMATION */
+
+.movie-details > div {
+  flex: 1;
+}
+
+.movie-details h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: white;
+}
+
+.movie-details p {
+  font-size: 15px;
+  color: #c7bfd2;
+  margin-bottom: 17px;
+  line-height: 1.7;
+}
+
+.movie-details p:last-of-type {
+  margin-top: 22px;
+  color: #e0d7eb;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* SELECT SHOW BUTTON */
+
+.movie-details .book-btn {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  color: white;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.movie-details .book-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(168, 85, 247, 0.35);
+}
+
+/* BACK BUTTON */
+
+.movie-details .back-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid #a855f7;
+  padding: 12px 22px;
+  border-radius: 8px;
+  margin-left: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.movie-details .back-btn:hover {
+  background: #a855f7;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .movie-details {
+    flex-direction: column;
+    align-items: center;
+    margin: 25px 15px;
+    padding: 25px 18px;
+    gap: 30px;
+  }
+
+  .movie-details img {
+    width: 100%;
+    max-width: 280px;
+    height: 380px;
+  }
+
+  .movie-details > div {
+    width: 100%;
+  }
+
+  .movie-details h1 {
+    font-size: 28px;
+  }
+
+  .movie-details .back-btn {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+}

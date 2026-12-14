@@ -1,0 +1,232 @@
+/* GLOBAL CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #100d18;
+  color: #ffffff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* HERO SECTION */
+.hero {
+  margin: 30px 50px;
+  padding: 75px 50px;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #291747, #171126, #100d18);
+  border: 1px solid #34224d;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.hero p {
+  color: #c4b9d4;
+  font-size: 16px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* COMMON BUTTON */
+.book-btn {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  margin-top: 12px;
+}
+
+.book-btn {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(168, 85, 247, 0.35);
+}
+
+/* MOVIE SECTION */
+.movies-section {
+  padding: 25px 50px 50px;
+}
+
+.movies-section h2 {
+  font-size: 26px;
+  margin-bottom: 28px;
+  border-left: 4px solid #a855f7;
+  padding-left: 12px;
+}
+
+/* MOVIE CONTAINER */
+.movie-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 28px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+  background: #1c1728;
+  padding: 12px;
+  border: 1px solid #302641;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  border-color: #a855f7;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.movie-poster {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 9px;
+  margin-bottom: 14px;
+  transition: transform 0.4s ease;
+}
+
+.movie-card:hover .movie-poster {
+  transform: scale(1.02);
+}
+
+.movie-card h3 {
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.movie-card p {
+  color: #b8afc6;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* MOVIE DETAILS PAGE */
+.movie-details {
+  display: flex;
+  gap: 45px;
+  padding: 60px 80px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.movie-details img {
+  width: 320px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+}
+
+.movie-details h1 {
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+.movie-details p {
+  margin-bottom: 16px;
+  color: #c7bfd2;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #a855f7;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #a855f7;
+}
+
+/* NO MOVIES FOUND */
+.movies-section > p {
+  color: #b8afc6;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .hero {
+    margin: 20px;
+    padding: 45px 25px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .movies-section {
+    padding: 20px;
+  }
+
+  .movie-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .movie-card {
+    width: 100%;
+  }
+
+  .movie-poster {
+    height: 220px;
+  }
+
+  .movie-details {
+    flex-direction: column;
+    padding: 30px 20px;
+    align-items: flex-start;
+  }
+
+  .movie-details img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .movie-details h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 400px) {
+  .movie-container {
+    grid-template-columns: 1fr;
+  }
+}
